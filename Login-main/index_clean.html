@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Naveen Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,600i,700" rel="stylesheet">
+    
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link href="assets/css/custom.css" rel="stylesheet">
+</head>
+
+<body class="dark home-page">
+    <!-- PRELOADER STARTS -->
+    <div id="preloader">
+        <div class="line"></div>
+    </div>
+    <!-- PRELOADER ENDS -->
+    
+    <!-- Header Starts -->
+    <header class="header" id="navbar-collapse-toggle">
+        <!-- Fixed Navigation Starts -->
+        <ul id="desktop-nav" class="icon-menu d-none d-lg-block">
+            <li class="icon-box desktop-nav-element active" data-page="home">
+                <i class="fa fa-home"></i>
+                <div>
+                    <h2>Home</h2>
+                </div>
+            </li>
+            <li class="icon-box desktop-nav-element" data-page="about">
+                <i class="fa fa-user"></i>
+                <div>
+                    <h2>About</h2>
+                </div>
+            </li>
+            <li class="icon-box desktop-nav-element" data-page="portfolio">
+                <i class="fa fa-briefcase"></i>
+                <div>
+                    <h2>Portfolio</h2>
+                </div>
+            </li>
+            <li class="icon-box desktop-nav-element" data-page="contact">
+                <i class="fa fa-envelope-open"></i>
+                <div>
+                    <h2>Contact</h2>
+                </div>
+            </li>
+            <li class="icon-box desktop-nav-element" onclick="login()">
+                <i class="fa fa-download"></i>
+                <div>
+                    <h2>Download</h2>
+                </div>
+            </li>
+        </ul>
+        <!-- Fixed Navigation Ends -->
+        
+        <!-- Mobile Menu Starts -->
+        <nav class="d-block d-lg-none">
+            <div id="inputmobile" class="inputmobile">
+                <input type="checkbox" id="trigger-mobile">
+                <label for="trigger-mobile" class="trigger-mobile">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul id="mobile-nav">
+                    <li class="mobile-nav-element active" data-page="home">
+                        <div>
+                            <i class="fa fa-home"></i>
+                            <span>Home</span>
+                        </div>
+                    </li>
+                    <li class="mobile-nav-element" data-page="about">
+                        <div>
+                            <i class="fa fa-user"></i>
+                            <span>About</span>
+                        </div>
+                    </li>
+                    <li class="mobile-nav-element" data-page="portfolio">
+                        <div>
+                            <i class="fa fa-folder-open"></i>
+                            <span>Portfolio</span>
+                        </div>
+                    </li>
+                    <li class="mobile-nav-element" data-page="contact">
+                        <div>
+                            <i class="fa fa-envelope-open"></i>
+                            <span>Contact</span>
+                        </div>
+                    </li>
+                    <li class="mobile-nav-element" onclick="login()">
+                        <div>
+                            <i class="fa fa-download"></i>
+                            <span>Download</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <!-- Mobile Menu Ends -->
+    </header>
+    <!-- Header Ends -->
+
+    <!-- Main Content Starts -->
+    <div class="pages">
+        <!-- Home Section -->
+        <div class="page page--current" id="home">
+            <div class="home">
+                <div class="container-fluid main-container container-home p-0">
+                    <div class="color-block d-none d-lg-block"></div>
+                    <div class="row home-details-container align-items-center">
+                        <div class="col-lg-4 d-none d-lg-block">
+                            <img class="img-fluid" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYvFVFK8GFaiESmPDuiHsbSNWJR5fJSoojOZ1tBn0gJzi5tZHatVTDl20giU854fQY60r3i5xvmx2n840Hj-ZXkCUhD0BQw_MEIm_6zhRdi51myOgWoEtqGva5jJ_nkMtyFRG8gbgLJm26XL4LmXZwk_OtyZF4C5i0xkHTVgUZwZVobbF3vUFv0gF7bXbs/s1600/Frequency%20sepration.tif" alt="main image for desktop">
+                        </div>
+                        <div class="col-12 col-lg-8 home-details text-left text-sm-center text-lg-left">
+                            <div>
+                                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-lJHXVK6ocI5ivIWrDr_VNgM7AvlIeSwRkYZUBetazL7vvtIJGr1RLJjAbbgPQ4-yiuQkPAF0cjdrdj3-41ini0Mb8NRHybQ5d1GrC9bPeb-yvTgc91cxKvETjTgDVoJiW5CSVyq8S32RX9kHTtyxt-MgI7mgcu_F-lb9jhmkPh-fRzMtfCOemRV6lbmR/s1600/img-mobile.tif" class="img-fluid main-img-mobile d-none d-sm-block d-lg-none" alt="my picture">
+                                <h1 class="text-uppercase poppins-font">I'm Naveen Kumar.<span>GRAPHIC DESIGNER</span></h1>
+                                <p class="open-sans-font">"Hi, I'm Naveen Kumar Yadav. I'm a passionate Full Stack Developer with 5+ years of experience in web development, mobile app development, and software engineering. I specialize in creating innovative solutions and delivering high-quality software products that drive business success."</p>
+                                <a id="link-about" class="button">
+                                    <span class="button-text">more about me</span>
+                                    <span class="button-icon fa fa-arrow-right"></span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Section -->
+        <div class="page" id="about">
+            <!-- Main Content Starts -->
+            <!-- Section Title Starts -->
+            <div class="title-section text-left text-sm-center">
+                <h2>ABOUT <span>ME</span></h2>
+                <span class="title-bg">Resume</span>
+            </div>
+            <!-- Section Title Ends -->
+            <div class="about">
+                <div class="main-content">
+                    <div class="container">
+                        <div class="row">
+                            <!-- Personal Info Starts -->
+                            <div class="col-12 col-lg-5 col-xl-6">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <h3 class="text-uppercase custom-title mb-0 ft-wt-600">personal infos</h3>
+                                    </div>
+                                    <div class="col-12 d-block d-sm-none">
+                                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjT0GFRAVBuZIkF3SQtRuaCna74JghhEKJPmM7IStKlLscWKRCWS1gdm3m-EAc1nP2-k1TqHqX6rsnecdKOlGdvzJTliTDf-Aw1vXBh41QOYWddFsUH-qCk1HIRraLKZTDSeic1UdDBdAj5oaT-M6fvym_izDXhefUHW7DD2nK1xiKE9Zj3W-R8tbqWW4UE/s1600/img-mobile.jpg" class="img-fluid main-img-mobile" alt="my picture">
+                                    </div>
+                                    <div class="col-6">
+                                        <ul class="about-list list-unstyled open-sans-font">
+                                            <li>
+                                                <span class="title">first name :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Naveen Kumar</span>
+                                            </li>
+                                            <li>
+                                                <span class="title">last name :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Yadav</span>
+                                            </li>
+                                            <li>
+                                                <span class="title">Age :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">27 year</span>
+                                            </li>
+                                            <li>
+                                                <span class="title">Nationality :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Indian</span>
+                                            </li>
+                                            <li>
+                                                <span class="title">Freelance :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Available</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-6">
+                                        <ul class="about-list list-unstyled open-sans-font">
+                                            <li>
+                                                <span class="title">Address :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Roshan Nagar Faridabad Haryana</span>
+                                            </li>
+                                            <li>
+                                                <span class="title">phone :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">
+                                                    <a href="tel:+91 9718884248" style="color:rgb(255,255,255);">+91 9718884248</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <span class="title">Email :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">
+                                                    <a href="mailto:naveenyadavfbd@gmail.com" style="color:rgb(255,255,255);">naveenyadavfbd@gmail.com</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <span class="title">Telegram:</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">
+                                                    <a href="https://t.me/Nkymentor" style="color:rgb(255,255,255);">Nkymentor</a>
+                                                </span>
+                                            </li>
+                                            <li>
+                                                <span class="title">langages :</span>
+                                                <span class="value d-block d-sm-inline-block d-lg-block d-xl-inline-block">Hindi, English</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-12 mt-3">
+                                        <a class="button" href="https://drive.google.com/file/d/1dKg3NC_aV4R3h1D6aOBH-I3pf9HfcanB/view?usp=sharing">
+                                            <span class="button-text">Download CV</span>
+                                            <span class="button-icon fa fa-download"></span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Personal Info Ends -->
+                            <!-- Boxes Starts -->
+                            <div class="col-12 col-lg-7 col-xl-6 mt-5 mt-lg-0">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <div class="box-stats with-margin">
+                                            <h3 class="poppins-font position-relative">5</h3>
+                                            <p class="open-sans-font m-0 position-relative text-uppercase">years of <span class="d-block">experience</span></p>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="box-stats with-margin">
+                                            <h3 class="poppins-font position-relative">100</h3>
+                                            <p class="open-sans-font m-0 position-relative text-uppercase">completed <span class="d-block">projects</span></p>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="box-stats">
+                                            <h3 class="poppins-font position-relative">5</h3>
+                                            <p class="open-sans-font m-0 position-relative text-uppercase">Happy <span class="d-block">customers</span></p>
+                                        </div>
+                                    </div>
+                                    <div class="col-6">
+                                        <div class="box-stats">
+                                            <h3 class="poppins-font position-relative">10</h3>
+                                            <p class="open-sans-font m-0 position-relative text-uppercase">Team<span class="d-block">Member</span></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Boxes Ends -->
+                        </div>
+                        <hr class="separator">
+                        <!-- Skills Starts -->
+                        <div class="row">
+                            <div class="col-12">
+                                <h3 class="text-uppercase pb-4 pb-sm-5 mb-3 mb-sm-0 text-left text-sm-center custom-title ft-wt-600">My Skills</h3>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-sm-5">
+                                <div class="c100 p75">
+                                    <span>75%</span>
+                                    <div class="slice">
+                                        <div class="bar"></div>
+                                        <div class="fill"></div>
+                                    </div>
+                                </div>
+                                <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">Illustrator</h6>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-sm-5">
+                                <div class="c100 p89">
+                                    <span>89%</span>
+                                    <div class="slice">
+                                        <div class="bar"></div>
+                                        <div class="fill"></div>
+                                    </div>
+                                </div>
+                                <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">Photoshop</h6>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-sm-5">
+                                <div class="c100 p70">
+                                    <span>70%</span>
+                                    <div class="slice">
+                                        <div class="bar"></div>
+                                        <div class="fill"></div>
+                                    </div>
+                                </div>
+                                <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">InDesign</h6>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-sm-5">
+                                <div class="c100 p66">
+                                    <span>66%</span>
+                                    <div class="slice">
+                                        <div class="bar"></div>
+                                        <div class="fill"></div>
+                                    </div>
+                                </div>
+                                <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">After Effects</h6>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-sm-5">
+                                <div class="c100 p95">
+                                    <span>95%</span>
+                                    <div class="slice">
+                                        <div class="bar"></div>
+                                        <div class="fill"></div>
+                                    </div>
+                                </div>
+                                <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">Premiere Pro</h6>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-sm-5">
+                                <div class="c100 p50">
+                                    <span>50%</span>
+                                    <div class="slice">
+                                        <div class="bar"></div>
+                                        <div class="fill"></div>
+                                    </div>
+                                </div>
+                                <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">Audition</h6>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-sm-5">
+                                <div class="c100 p65">
+                                    <span>65%</span>
+                                    <div class="slice">
+                                        <div class="bar"></div>
+                                        <div class="fill"></div>
+                                    </div>
+                                </div>
+                                <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">Character Animator</h6>
+                            </div>
+                            <div class="col-6 col-md-3 mb-3 mb-sm-5">
+                                <div class="c100 p45">
+                                    <span>45%</span>
+                                    <div class="slice">
+                                        <div class="bar"></div>
+                                        <div class="fill"></div>
+                                    </div>
+                                </div>
+                                <h6 class="text-uppercase open-sans-font text-center mt-2 mt-sm-4">Figma</h6>
+                            </div>
+                        </div>
+                        <!-- Skills Ends -->
+                        <hr class="separator mt-1">
+                        <!-- Experience & Education Starts -->
+                        <div class="row">
+                            <div class="col-12">
+                                <h3 class="text-uppercase pb-5 mb-0 text-left text-sm-center custom-title ft-wt-600">Experience <span>&</span> Education</h3>
+                            </div>
+                            <div class="col-lg-6 m-15px-tb">
+                                <div class="resume-box">
+                                    <ul>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-briefcase"></i>
+                                            </div>
+                                            <span class="time open-sans-font text-uppercase">2023 - Present</span>
+                                            <h5 class="poppins-font text-uppercase">ADG Online Solution<span class="place open-sans-font">Graphic Desiger</span></h5>
+                                            <p class="open-sans-font">Graphic Designer at ADG Online Solution Pvt Ltd, where I craft dynamic visual assets to enhance user interfaces and elevate digital experiences in the IT sector, blending creative design with cutting-edge technology.</p>
+                                        </li>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-briefcase"></i>
+                                            </div>
+                                            <span class="time open-sans-font text-uppercase">2021 - 2023</span>
+                                            <h5 class="poppins-font text-uppercase">ImageImpact,pvt,ltd<span class="place open-sans-font">Print Media Graphic</span></h5>
+                                            <p class="open-sans-font">Graphic Designer at Image Impact Pvt Ltd, where I created visually impactful designs for print media, delivering compelling and effective visual solutions that enhance brand identity and communication.</p>
+                                        </li>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-briefcase"></i>
+                                            </div>
+                                            <span class="time open-sans-font text-uppercase">2019 - 2020</span>
+                                            <h5 class="poppins-font text-uppercase">Postive Images Pvt Ltd<span class="place open-sans-font">Printing Agency</span></h5>
+                                            <p class="open-sans-font">Graphic Designer at Positive Images Pvt. Ltd., where I launched my career by developing compelling print media and honing design skills.</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-6 m-15px-tb">
+                                <div class="resume-box">
+                                    <ul>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-graduation-cap"></i>
+                                            </div>
+                                            <span class="time open-sans-font text-uppercase">2021-Present</span>
+                                            <h5 class="poppins-font text-uppercase">Master Degree <span class="place open-sans-font">Pursuing</span></h5>
+                                            <p class="open-sans-font">Pursuing advanced knowledge and expertise Enhancing skills and professional network Positioning for future leadership and success</p>
+                                        </li>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-graduation-cap"></i>
+                                            </div>
+                                            <span class="time open-sans-font text-uppercase">2020</span>
+                                            <h5 class="poppins-font text-uppercase">Bachelor's Degree<span class="place open-sans-font">Completed</span></h5>
+                                            <p class="open-sans-font">Earned a Bachelor's degree with academic excellence Gained comprehensive knowledge and industry insights Built a strong foundation for professional growth</p>
+                                        </li>
+                                        <li>
+                                            <div class="icon">
+                                                <i class="fa fa-graduation-cap"></i>
+                                            </div>
+                                            <span class="time open-sans-font text-uppercase">2017</span>
+                                            <h5 class="poppins-font text-uppercase">Senior Secondary<span class="place open-sans-font">Completed</span></h5>
+                                            <p class="open-sans-font">Successfully completed senior secondary education Developed strong foundational knowledge and skills Prepared for higher education and future opportunities</p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Experience & Education Ends -->
+                    </div>
+                </div>
+            </div>
+            <!-- Main Content Ends -->
+        </div>
+
+        <!-- Portfolio Section -->
+        <div class="page" id="portfolio">
+            <!-- Main Content Starts -->
+            <div class="portfolio">
+                <!-- Page Title Starts -->
+                <div class="title-section text-left text-sm-center">
+                    <h2>my <span>portfolio</span></h2>
+                    <span class="title-bg">works</span>
+                </div>
+                <!-- Page Title Ends -->
+                <div class="main-content text-center">
+                    <div id="grid-gallery" class="container grid-gallery">
+                        <!-- Portfolio Grid Starts -->
+                        <div class="grid-wrap">
+                            <ul class="row grid gridlist">
+                                <!-- Portfolio Item Starts -->
+                                <li>
+                                    <figure>
+                                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJG0clYnxSUG4ihM-JSAHQzLMWrhMbSRVuSqIqEUtHhBIfNMK5HJ8CjbS3oH9CcfVecCAfOegxuFDhVgkRJ67jmZShyphenhyphenntdQ32faj0O2j2C_Pi8u4mLuIEDoc_ht5FIDGLM6CmHykGe1ktvzvE9Cr7GegJZBhDfc5vICNk66MG43jEs4jWQR1ZQYhr1Q7n4/s1600/1.jpg" alt="Portfolio-1">
+                                        <div>
+                                            <span>Image Project</span>
+                                        </div>
+                                    </figure>
+                                </li>
+                                <!-- Portfolio Item Ends -->
+                                <!-- Portfolio Item Starts -->
+                                <li>
+                                    <figure>
+                                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgokJW8pXQ1QiW0QIOiL5gv6hese2RDKbG7j-lXm1i9yP8rvhvqNJAJFeRfkRi98UYZnXMCCwRirweQnh-5PXIjQC9gGMxcdgXbrsc1UAmom9xJ-e0c1fsypMcjcVKqXiz24pEdOqjpZDgPpGPQwcAZPs_HmxWahQbMVfKJcRhqFJMIFBw-ug05VzOss90x/s1600/2.jpg" alt="Portolio-2">
+                                        <div>
+                                            <span>Image Project</span>
+                                        </div>
+                                    </figure>
+                                </li>
+                                <!-- Portfolio Item Ends -->
+                                <!-- Portfolio Item Starts -->
+                                <li>
+                                    <figure>
+                                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSlA1Utrn3gnSntUoMv3-Nv47Qt3O0EGoFjjhf-z8JdlzCn7dOamHrvBPNal8mZ1gDboG1tJS0bpSzn3cVXMWRhP7bBVyxbRfL6TrB5pzMzsXWDmxYZYwq4lALPPgtrQelHpNaFVkpy4BzK_0iF9aX-IMVzcWI8_ygSo0PQkfb6ZdbTIjMKoTDhJJM4sc7/s1600/3.jpg" alt="Portolio-3">
+                                        <div>
+                                            <span>Youtube Project</span>
+                                        </div>
+                                    </figure>
+                                </li>
+                                <!-- Portfolio Item Ends -->
+                                <!-- Portfolio Item Starts -->
+                                <li>
+                                    <figure>
+                                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBZAVQ53Y7y9meXIbC_wsS5sQoJcn7-gaHWu7MhBk_qKguSpPkKA35-gE_IKJbvFMuHkk3X8SEoLtUXoWjZ3yd_tORgdAicAOw3R6LvExSXsv4y77msK1Z8tkIfHnDjfK7K9Lf2WV94sGB5DYoAwymV0deW3HkhvT4Bts6lXXNvCNogQDHL8lCltWVJVzl/s1600/4.jpg" alt="Portolio-4">
+                                        <div>
+                                            <span>Slider Project</span>
+                                        </div>
+                                    </figure>
+                                </li>
+                                <!-- Portfolio Item Ends -->
+                                <!-- Portfolio Item Starts -->
+                                <li>
+                                    <figure>
+                                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicRT89yoyJ602k_UbzCUsJMU4ObsWjqQl26lf2VzIZuWPYuW-ZRAOw0quZciOQV4tIjNPHdJTTm0y0GU_gqxn5bPcOEsxbWdzU1mSvsm2ctdKdMm61ysOojVHjYELEx1RZLU-QTRELjMFgrMgBJj7SFD3lXSp6qKoAWjXnAT5rs4gK6itWQ0FJy_PYGH1d/s1600/5.jpeg" alt="Portolio-5">
+                                        <div>
+                                            <span>Local Video Project</span>
+                                        </div>
+                                    </figure>
+                                </li>
+                                <!-- Portfolio Item Ends -->
+                                <!-- Portfolio Item Starts -->
+                                <li>
+                                    <figure>
+                                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoYAWA3b2nZN8NySzx9QjueDXShCajgROKZv5TOtRWr8Z44HpfmjVoKnteAngBFsCUljywGDq7q4XlMipHAXi-8lWw1s8GyR63vVW8Vs7qYY_iW8uFA3tESP6VbYyHO32JfcxDIqOEiHuvf92V7AyYB8Tqlml9Z8C4kAVT_JAEQRxM_7fnUla7ZEaymxLQ/s1600/6.jpeg" alt="Portolio-6">
+                                        <div>
+                                            <span>Image Project</span>
+                                        </div>
+                                    </figure>
+                                </li>
+                                <!-- Portfolio Item Ends -->
+                            </ul>
+                        </div>
+                        <!-- Portfolio Grid Ends -->
+                    </div>
+                </div>
+            </div>
+            <!-- Main Content Ends -->
+        </div>
+
+        <!-- Contact Section -->
+        <div class="page" id="contact">
+            <!-- Main Content Starts -->
+            <div class="contact">
+                <!-- Page Title Starts -->
+                <div class="title-section text-left text-sm-center">
+                    <h2>get <span>in touch</span></h2>
+                    <span class="title-bg">contact</span>
+                </div>
+                <!-- Page Title Ends -->
+                <div class="main-content">
+                    <div class="container">
+                        <div class="row">
+                            <!-- Left Side Starts -->
+                            <div class="col-12 col-lg-4">
+                                <div class="custom-span-contact">
+                                    <i class="fa fa-phone"></i>
+                                    <span>phone number</span>
+                                    <p>+91 9718884248</p>
+                                </div>
+                                <div class="custom-span-contact">
+                                    <i class="fa fa-envelope-open"></i>
+                                    <span>email address</span>
+                                    <p>naveenyadavfbd@gmail.com</p>
+                                </div>
+                                <div class="custom-span-contact">
+                                    <i class="fa fa-map-marker"></i>
+                                    <span>my location</span>
+                                    <p>Roshan Nagar Faridabad Haryana</p>
+                                </div>
+                                <ul class="social list-unstyled">
+                                    <li><a href="https://t.me/Nkymentor"><i class="fab fa-telegram"></i></a></li>
+                                    <li><a href="mailto:naveenyadavfbd@gmail.com"><i class="fa fa-envelope"></i></a></li>
+                                    <li><a href="tel:+919718884248"><i class="fa fa-phone"></i></a></li>
+                                </ul>
+                            </div>
+                            <!-- Left Side Ends -->
+                            <!-- Right Side Starts -->
+                            <div class="col-12 col-lg-8">
+                                <form class="contactform" onsubmit="handleContactForm(event)">
+                                    <div class="row">
+                                        <div class="col-12 col-md-6">
+                                            <input type="text" name="name" placeholder="YOUR NAME" required>
+                                        </div>
+                                        <div class="col-12 col-md-6">
+                                            <input type="email" name="email" placeholder="YOUR EMAIL" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <input type="text" name="subject" placeholder="YOUR SUBJECT" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <textarea name="message" placeholder="YOUR MESSAGE" rows="5" required></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="button">
+                                                <span class="button-text">send message</span>
+                                                <span class="button-icon fa fa-paper-plane"></span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <!-- Right Side Ends -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Main Content Ends -->
+        </div>
+        
+        <!-- Download Page Starts -->
+        <div id="download" class="page">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="custom-title">
+                            <h2>Download Center</h2>
+                            <p>Select and download your preferred software</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <!-- Windows XP -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-30">
+                        <article class="post-container">
+                            <div class="post-thumb">
+                                <a href="#" class="d-block position-relative overflow-hidden">
+                                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMiA0u2pSnfdlOkM9mKlao1OP6vDxBh0dfdUJJQOASGlCb2dRH4omZ9mk0Z3hosyXienDPJFB3L9OqOwzh4R1CZZTDQzHX6ao5JZHk3WZuMeXYo08GO4TrceTpAQyjV9nBcohS23J3izG9AgOYANiP8c7RKoxI8P-mJihOWMPbLmQGL8UvW-OVZpBofexI/s1600/Windows%20Xp.jpg" class="img-fluid" alt="Windows XP">
+                                </a>
+                            </div>
+                            <div class="post-content">
+                                <div class="entry-header">
+                                    <h3>
+                                        <a href="#">Windows XP</a>
+                                    </h3>
+                                </div>
+                                <div class="entry-content open-sans-font">
+                                    <b>Select OS</b> <br>
+                                    <select id="downloadSelect" style="width: 200px;">
+                                        <option value="https://download.microsoft.com/download/8/1/d/81d1f546-f951-45c5-964d-56bdbd758ba4/w2k3sp2_3959_usa_x64fre_spcd.iso">Genuine</option>
+                                        <option value="#">Black Addition Pre Activated X64</option>
+                                        <option value="#">Black Addition Pre Activated X86</option>
+                                    </select>
+                                    <button onclick="downloadFile()" style="background-color: #faa519; border: none; margin-top: 4px;" onmouseover="this.style.backgroundColor='yellow';" onmouseout="this.style.backgroundColor='#faa519';">Download</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Windows 7 -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-30">
+                        <article class="post-container">
+                            <div class="post-thumb">
+                                <a href="#" class="d-block position-relative overflow-hidden">
+                                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMiA0u2pSnfdlOkM9mKlao1OP6vDxBh0dfdUJJQOASGlCb2dRH4omZ9mk0Z3hosyXienDPJFB3L9OqOwzh4R1CZZTDQzHX6ao5JZHk3WZuMeXYo08GO4TrceTpAQyjV9nBcohS23J3izG9AgOYANiP8c7RKoxI8P-mJihOWMPbLmQGL8UvW-OVZpBofexI/s1600/Windows%207.jpg" class="img-fluid" alt="Windows 7">
+                                </a>
+                            </div>
+                            <div class="post-content">
+                                <div class="entry-header">
+                                    <h3>
+                                        <a href="#">Windows 7</a>
+                                    </h3>
+                                </div>
+                                <div class="entry-content open-sans-font">
+                                    <b>Select OS</b> <br>
+                                    <select id="downloadSelect2" style="width: 200px;">
+                                        <option value="#">Ultimate Edition</option>
+                                        <option value="#">Professional Edition</option>
+                                        <option value="#">Home Premium</option>
+                                    </select>
+                                    <button onclick="downloadFile2()" style="background-color: #faa519; border: none; margin-top: 4px;" onmouseover="this.style.backgroundColor='yellow';" onmouseout="this.style.backgroundColor='#faa519';">Download</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Windows 10 -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-30">
+                        <article class="post-container">
+                            <div class="post-thumb">
+                                <a href="#" class="d-block position-relative overflow-hidden">
+                                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMiA0u2pSnfdlOkM9mKlao1OP6vDxBh0dfdUJJQOASGlCb2dRH4omZ9mk0Z3hosyXienDPJFB3L9OqOwzh4R1CZZTDQzHX6ao5JZHk3WZuMeXYo08GO4TrceTpAQyjV9nBcohS23J3izG9AgOYANiP8c7RKoxI8P-mJihOWMPbLmQGL8UvW-OVZpBofexI/s1600/Windows%2010.jpg" class="img-fluid" alt="Windows 10">
+                                </a>
+                            </div>
+                            <div class="post-content">
+                                <div class="entry-header">
+                                    <h3>
+                                        <a href="#">Windows 10</a>
+                                    </h3>
+                                </div>
+                                <div class="entry-content open-sans-font">
+                                    <b>Select OS</b> <br>
+                                    <select id="downloadSelect3" style="width: 200px;">
+                                        <option value="#">Pro Edition</option>
+                                        <option value="#">Home Edition</option>
+                                        <option value="#">Enterprise Edition</option>
+                                    </select>
+                                    <button onclick="downloadFile3()" style="background-color: #faa519; border: none; margin-top: 4px;" onmouseover="this.style.backgroundColor='yellow';" onmouseout="this.style.backgroundColor='#faa519';">Download</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Windows 11 -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-30">
+                        <article class="post-container">
+                            <div class="post-thumb">
+                                <a href="#" class="d-block position-relative overflow-hidden">
+                                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMiA0u2pSnfdlOkM9mKlao1OP6vDxBh0dfdUJJQOASGlCb2dRH4omZ9mk0Z3hosyXienDPJFB3L9OqOwzh4R1CZZTDQzHX6ao5JZHk3WZuMeXYo08GO4TrceTpAQyjV9nBcohS23J3izG9AgOYANiP8c7RKoxI8P-mJihOWMPbLmQGL8UvW-OVZpBofexI/s1600/Windows%2011.jpg" class="img-fluid" alt="Windows 11">
+                                </a>
+                            </div>
+                            <div class="post-content">
+                                <div class="entry-header">
+                                    <h3>
+                                        <a href="#">Windows 11</a>
+                                    </h3>
+                                </div>
+                                <div class="entry-content open-sans-font">
+                                    <b>Select OS</b> <br>
+                                    <select id="downloadSelect4" style="width: 200px;">
+                                        <option value="#">Pro Edition</option>
+                                        <option value="#">Home Edition</option>
+                                        <option value="#">Enterprise Edition</option>
+                                    </select>
+                                    <button onclick="downloadFile4()" style="background-color: #faa519; border: none; margin-top: 4px;" onmouseover="this.style.backgroundColor='yellow';" onmouseout="this.style.backgroundColor='#faa519';">Download</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Office Suite -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-30">
+                        <article class="post-container">
+                            <div class="post-thumb">
+                                <a href="#" class="d-block position-relative overflow-hidden">
+                                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMiA0u2pSnfdlOkM9mKlao1OP6vDxBh0dfdUJJQOASGlCb2dRH4omZ9mk0Z3hosyXienDPJFB3L9OqOwzh4R1CZZTDQzHX6ao5JZHk3WZuMeXYo08GO4TrceTpAQyjV9nBcohS23J3izG9AgOYANiP8c7RKoxI8P-mJihOWMPbLmQGL8UvW-OVZpBofexI/s1600/Office.jpg" class="img-fluid" alt="Microsoft Office">
+                                </a>
+                            </div>
+                            <div class="post-content">
+                                <div class="entry-header">
+                                    <h3>
+                                        <a href="#">Microsoft Office</a>
+                                    </h3>
+                                </div>
+                                <div class="entry-content open-sans-font">
+                                    <b>Select Version</b> <br>
+                                    <select id="downloadSelect5" style="width: 200px;">
+                                        <option value="#">Office 2021</option>
+                                        <option value="#">Office 2019</option>
+                                        <option value="#">Office 365</option>
+                                    </select>
+                                    <button onclick="downloadFile5()" style="background-color: #faa519; border: none; margin-top: 4px;" onmouseover="this.style.backgroundColor='yellow';" onmouseout="this.style.backgroundColor='#faa519';">Download</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <!-- Adobe Suite -->
+                    <div class="col-12 col-md-6 col-lg-4 mb-30">
+                        <article class="post-container">
+                            <div class="post-thumb">
+                                <a href="#" class="d-block position-relative overflow-hidden">
+                                    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMiA0u2pSnfdlOkM9mKlao1OP6vDxBh0dfdUJJQOASGlCb2dRH4omZ9mk0Z3hosyXienDPJFB3L9OqOwzh4R1CZZTDQzHX6ao5JZHk3WZuMeXYo08GO4TrceTpAQyjV9nBcohS23J3izG9AgOYANiP8c7RKoxI8P-mJihOWMPbLmQGL8UvW-OVZpBofexI/s1600/Adobe.jpg" class="img-fluid" alt="Adobe Suite">
+                                </a>
+                            </div>
+                            <div class="post-content">
+                                <div class="entry-header">
+                                    <h3>
+                                        <a href="#">Adobe Suite</a>
+                                    </h3>
+                                </div>
+                                <div class="entry-content open-sans-font">
+                                    <b>Select Software</b> <br>
+                                    <select id="downloadSelect6" style="width: 200px;">
+                                        <option value="#">Photoshop 2024</option>
+                                        <option value="#">Premiere Pro</option>
+                                        <option value="#">After Effects</option>
+                                    </select>
+                                    <button onclick="downloadFile6()" style="background-color: #faa519; border: none; margin-top: 4px;" onmouseover="this.style.backgroundColor='yellow';" onmouseout="this.style.backgroundColor='#faa519';">Download</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Download Page Ends -->
+    </div>
+    <!-- Main Content Ends -->
+
+    <!-- Download Modal -->
+    <div id="downloadModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 9999;">
+        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; padding: 20px; border-radius: 10px;">
+            <h3>Download Options</h3>
+            <p>Select your operating system:</p>
+            <select id="downloadSelect" style="width: 200px; padding: 10px; margin: 10px 0;">
+                <option value="https://download.microsoft.com/download/8/1/d/81d1f546-f951-45c5-964d-56bdbd758ba4/w2k3sp2_3959_usa_x64fre_spcd.iso">Genuine</option>
+                <option value="#">Black Addition Pre Activated X64</option>
+                <option value="#">Black Addition Pre Activated X86</option>
+            </select>
+            <br>
+            <button onclick="downloadFile()" style="background-color: #faa519; border: none; padding: 10px 20px; margin: 10px 5px; cursor: pointer;">Download</button>
+            <button onclick="document.getElementById('downloadModal').style.display='none'" style="background-color: #dc3545; border: none; padding: 10px 20px; margin: 10px 5px; cursor: pointer; color: white;">Close</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- Bootstrap JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/login.js"></script>
+    <script src="assets/js/download.js"></script>
+</body>
+
+</html>
